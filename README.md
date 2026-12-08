@@ -20,4 +20,4 @@ Consolidar fundamentos de programação, manipulação e modelagem de dados, aut
 * **
 
 ---
-👤 **Autor:** Helison Emygdio Silva — [LinkedIn](https://www.linkedin.com/in/helison-emygdio-8830303a5/)
+👤 **Autor:** Helison Emygdio Silva — [LinkedIn](www.linkedin.com/in/helison-emygdio)
