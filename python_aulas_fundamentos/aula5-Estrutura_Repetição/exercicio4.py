@@ -1,3 +1,7 @@
+"""
+4)Peça ao usuário para digitar uma string e verifique se ela é um palíndromo (lê-se igual de trás para frente) usando for.
+"""
+
 texto = input("Digite a palavra: ")
 texto_invertido = ""
 

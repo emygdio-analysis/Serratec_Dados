@@ -19,7 +19,7 @@ while resposta == "S" or resposta == "s":
     
 media = soma / quantidade
 
-print(f"A soma total foi {soma} e a média foi {media}")
+print(f"A soma total foi {soma} e a média foi {media:.2f}")
     
 
 

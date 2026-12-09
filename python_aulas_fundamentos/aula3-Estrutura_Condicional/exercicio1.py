@@ -1,3 +1,7 @@
+"""
+1) Leia um número e retorne como resposta se ele é positivo, negativo ou zero. 
+"""
+
 x = int(input("Insira um número"))
 
 if x < 0:

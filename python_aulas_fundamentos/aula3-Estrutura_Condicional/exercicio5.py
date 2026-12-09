@@ -1,9 +1,19 @@
-nome = input ( 'Digite o nome: ')
-idade = int ( input ('Digite a idade: '))
-defi = input ( 'Pessoa com deficiência? (sim ou nao) ')
-gest = input ( 'Pessoa gestante? (sim ou nao) ')
+"""
+5) Implemente um programa que considera as seguintes opções para determinar se o usuário usará a fila preferencial ou a fila comum.
+O usuário usa a fila preferencial caso :
+● Possui mais de 65 anos : Usa fila preferencial
+● É deficiente físico : Usa fila preferencial
+● É gestante : Usa fila preferencial
+O programa recebe como entrada nome, a idade, e a condição especial do usuário, se houver.
+Exemplo de entrada: Maria, 22, deficiente
+Saída esperada: Fila preferencial 
+"""
 
-if idade >= 65 or defi == 'sim' or gest == 'sim':
-    print ('Fila preferêncial ' )
+nome = input("Digite o nome: ")
+idade = int(input("Digite a idade: "))
+condicao = input("Condição especial (deficiente, gestante ou nenhuma): ").strip().lower() #tira espaco || transforma tudo em minusculo.
+
+if idade > 65 or condicao == "deficiente" or condicao == "gestante":
+    print("Fila preferencial")
 else:
-    print ( 'Fila normal' )
+    print("Fila comum")
